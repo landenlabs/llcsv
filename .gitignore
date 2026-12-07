@@ -29,3 +29,9 @@ CMakeCache.txt
 a.out
 # Compiled objects
 *.o
+
+# Signed distribution / MSIX output (scripts\build-dist.ps1)
+dist/
+*.pfx
+*.msix
+*.appx
