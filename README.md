@@ -1,8 +1,8 @@
 ﻿<table border="0">
   <tr>
     <td>
-      <!-- VERSION -->v6.05.25<br>
-      <!-- DATE -->24-May-2026<br>
+      <!-- VERSION -->v6.12.10<br>
+      <!-- DATE -->13-Dec-2026<br>
       macOS<br>
       <a href="https://landenlabs.com">Home</a>
     </td>
@@ -37,7 +37,7 @@ This program is still under development and not ready for users.
 **Help screen**
 
 <pre>
-llcsv  Dennis Lang <!-- VERSION -->v6.05.25 (LandenLabs.com) <!-- DATE -->24-May-2026
+llcsv  Dennis Lang <!-- VERSION -->v6.12.10 (LandenLabs.com) <!-- DATE -->13-Dec-2026
 
 Des: CSV manipulator command line tool
 Use: llcsv [actions] ...

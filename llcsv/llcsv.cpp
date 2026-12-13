@@ -34,7 +34,7 @@
 
 // 4291 - No matching operator delete found
 #pragma warning( disable : 4291 )
-#define VERSION "v6.05.25"
+#define VERSION "v6.12.10"
 
 #include <stdio.h>
 #include <ctype.h>
